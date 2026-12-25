@@ -18,7 +18,7 @@
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-sobre-dark.png"><img src="assets/h-sobre-light.png" width="100%" alt="01 · Sobre: quem sou eu"></picture></div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-sobre-dark.png"><img src="assets/h-sobre-light.png" width="100%" alt="01 · Sobre: quem sou eu"></picture></h3>
 
 <br>
 
@@ -30,7 +30,7 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.png"><img src="assets/h-stack-light.png" width="100%" alt="02 · Stack: skills e tecnologias"></picture></div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.png"><img src="assets/h-stack-light.png" width="100%" alt="02 · Stack: skills e tecnologias"></picture></h3>
 
 <br>
 
@@ -38,7 +38,7 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projetos-dark.png"><img src="assets/h-projetos-light.png" width="100%" alt="03 · Portfólio: projetos em destaque"></picture></div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projetos-dark.png"><img src="assets/h-projetos-light.png" width="100%" alt="03 · Portfólio: projetos em destaque"></picture></h3>
 
 <br>
 
@@ -58,7 +58,7 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-trajetoria-dark.png"><img src="assets/h-trajetoria-light.png" width="100%" alt="04 · Trajetória: experiência e formação"></picture></div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-trajetoria-dark.png"><img src="assets/h-trajetoria-light.png" width="100%" alt="04 · Trajetória: experiência e formação"></picture></h3>
 
 <br>
 
@@ -66,7 +66,7 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-github-dark.png"><img src="assets/h-github-light.png" width="100%" alt="05 · GitHub: atividade"></picture></div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-github-dark.png"><img src="assets/h-github-light.png" width="100%" alt="05 · GitHub: atividade"></picture></h3>
 
 <br>
 
@@ -77,7 +77,7 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contato-dark.png"><img src="assets/h-contato-light.png" width="100%" alt="06 · Contato: vamos conversar"></picture></div>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contato-dark.png"><img src="assets/h-contato-light.png" width="100%" alt="06 · Contato: vamos conversar"></picture></h3>
 
 <br>
 

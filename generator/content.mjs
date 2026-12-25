@@ -23,9 +23,9 @@ export const buttons = [
 export const sections = [
   { id: "sobre", index: "01", eyebrow: "Sobre", title: "Quem sou eu", description: "Do suporte ao código: de onde venho e como trabalho." },
   { id: "stack", index: "02", eyebrow: "Stack", title: "Skills & Tecnologias", description: "O que uso de verdade nos meus projetos, com testes e CI em todos eles." },
-  { id: "projetos", index: "03", eyebrow: "Portfólio", title: "Projetos em destaque", description: "Produtos completos, com login, banco e deploy." },
+  { id: "projetos", index: "03", eyebrow: "Portfólio", title: "Projetos em destaque", description: "Produtos completos e publicados, do front ao banco quando o projeto pede." },
   { id: "trajetoria", index: "04", eyebrow: "Trajetória", title: "Experiência & formação", description: "Onde trabalhei, onde estudei e os cursos que mantêm a stack atualizada." },
-  { id: "github", index: "05", eyebrow: "GitHub", title: "Atividade", description: "Commits, linguagens e sequência de contribuições." },
+  { id: "github", index: "05", eyebrow: "GitHub", title: "Atividade", description: "Commits e sequência de contribuições." },
   { id: "contato", index: "06", eyebrow: "Contato", title: "Vamos conversar", description: "Respondo o mais breve possível." },
 ];
 
