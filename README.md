@@ -36,6 +36,18 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" width="100%" alt="Front-end: React, Next.js, TypeScript, JavaScript, HTML5, CSS3. UI e interação: Tailwind CSS, Radix UI, dnd-kit, D3.js, Recharts. Formulários e estado: React Hook Form, Zod, Zustand. Testes e qualidade: Vitest, Testing Library, Playwright, ESLint, GitHub Actions. Back-end e infra: Node.js, PostgreSQL, Neon, Drizzle ORM, Better Auth, Vercel. IA e fluxo: Claude Code, Git, pnpm."></picture></div>
 
+<details>
+<summary><b>Stack em texto</b></summary>
+
+- **Front-end:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3
+- **UI e interação:** Tailwind CSS, Radix UI, dnd-kit, D3.js, Recharts
+- **Formulários e estado:** React Hook Form, Zod, Zustand
+- **Testes e qualidade:** Vitest, Testing Library, Playwright, ESLint, GitHub Actions
+- **Back-end e infra:** Node.js, PostgreSQL, Neon, Drizzle ORM, Better Auth, Vercel
+- **IA e fluxo:** Claude Code, Git, pnpm
+
+</details>
+
 <br>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projetos-dark.png"><img src="assets/h-projetos-light.png" width="100%" alt="03 · Portfólio: projetos em destaque"></picture></h3>
@@ -50,7 +62,9 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <div align="center">
 
-**Demos:** [Encaixe ↗](https://dn-encaixe.vercel.app) · [Pede Aí ↗](https://dn-pede-ai.vercel.app) · [Entendendo Algoritmos ↗](https://entendendo-algoritmos.vercel.app)
+**[Encaixe ↗](https://dn-encaixe.vercel.app)**: agenda para quem atende com hora marcada<br>
+**[Pede Aí ↗](https://dn-pede-ai.vercel.app)**: pedidos do QR code da mesa direto para a cozinha e o bar, com a conta dividida<br>
+**[Entendendo Algoritmos ↗](https://entendendo-algoritmos.vercel.app)**: os capítulos do livro em visualizações interativas
 
 <a href="https://diegonatalo.dev/projetos"><b>Ver todos os 11 projetos no portfólio →</b></a>
 
@@ -63,6 +77,32 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 <br>
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trajetoria-dark.png"><img src="assets/trajetoria-light.png" width="100%" alt="Experiência: Assistente de Suporte Técnico N2 na WSNET (2025–2026), N1 na WSNET (2024–2025) e Instrutor Convidado na WS Academy (2025–2026). Formação: Tecnólogo em ADS no IFSP (2019–2022) e Técnico em Informática para Internet na Etec (2016–2018). Certificados: Generative AI Software Engineering Specialization (Vanderbilt, cursando), Metodologias Ágeis (Rocketseat), Meta React Native Specialization, Meta Front-End Developer Professional Certificate, Google Fundamentos do design de UX, Ignite React.js (Rocketseat) e Design Thinking (FIAP)."></picture></div>
+
+<details>
+<summary><b>Trajetória em texto</b></summary>
+
+**Experiência**
+
+- Assistente de Suporte Técnico N2, WSNET (2025–2026)
+- Assistente de Suporte Técnico N1, WSNET (2024–2025)
+- Instrutor Convidado, WS Academy (2025–2026)
+
+**Formação**
+
+- Tecnólogo em ADS, IFSP (2019–2022)
+- Técnico em Informática para Internet, Etec (2016–2018)
+
+**Certificados**
+
+- Generative AI Software Engineering Specialization (Vanderbilt, cursando)
+- Metodologias Ágeis (Rocketseat)
+- Meta React Native Specialization
+- Meta Front-End Developer Professional Certificate
+- Google Fundamentos do design de UX
+- Ignite React.js (Rocketseat)
+- Design Thinking (FIAP)
+
+</details>
 
 <br>
 
