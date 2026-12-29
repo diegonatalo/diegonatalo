@@ -111,7 +111,6 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 <br>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=diegonatalo&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=060b0e&title_color=38e8a8&text_color=e7f1ee&icon_color=5aa9ff&border_color=26353b"><img height="165" alt="Estatísticas do GitHub de Diego Natalo" src="https://github-readme-stats.vercel.app/api?username=diegonatalo&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=f4f8f6&title_color=0a7a57&text_color=0a1512&icon_color=2563eb&border_color=d8e3de"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=diegonatalo&locale=pt_BR&background=060B0E&border=26353B&stroke=26353B&ring=38E8A8&fire=5AA9FF&currStreakNum=E7F1EE&currStreakLabel=38E8A8&sideNums=E7F1EE&sideLabels=9DB1AA&dates=9DB1AA"><img height="165" alt="Sequência de contribuições no GitHub" src="https://streak-stats.demolab.com?user=diegonatalo&locale=pt_BR&background=F4F8F6&border=D8E3DE&stroke=D8E3DE&ring=0A7A57&fire=2563EB&currStreakNum=0A1512&currStreakLabel=0A7A57&sideNums=0A1512&sideLabels=3F524C&dates=5A6C66"></picture>
 </div>
 
