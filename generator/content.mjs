@@ -8,7 +8,7 @@ export const hero = {
     "Construo produtos web de ponta a ponta, do front ao deploy, usando IA no fluxo de trabalho. Testes, CI e acessibilidade garantem que o que vai para produção seja bem acabado.",
   stats: [
     { value: "11", label: "Projetos" },
-    { value: "28", label: "Tecnologias" },
+    { value: "27", label: "Tecnologias" },
     { value: "6", label: "Certificados" },
   ],
 };
@@ -22,17 +22,17 @@ export const buttons = [
 
 export const sections = [
   { id: "sobre", index: "01", eyebrow: "Sobre", title: "Quem sou eu", description: "Do suporte ao código: de onde venho e como trabalho." },
-  { id: "stack", index: "02", eyebrow: "Stack", title: "Skills & Tecnologias", description: "O que uso de verdade nos meus projetos, com testes e CI em todos eles." },
+  { id: "stack", index: "02", eyebrow: "Stack", title: "Skills & Tecnologias", description: "O que uso de verdade nos meus projetos, com testes e CI nos do portfólio." },
   { id: "projetos", index: "03", eyebrow: "Portfólio", title: "Projetos em destaque", description: "Produtos completos e publicados, do front ao banco quando o projeto pede." },
   { id: "trajetoria", index: "04", eyebrow: "Trajetória", title: "Experiência & formação", description: "Onde trabalhei, onde estudei e os cursos que mantêm a stack atualizada." },
-  { id: "github", index: "05", eyebrow: "GitHub", title: "Atividade", description: "Commits e sequência de contribuições." },
+  { id: "github", index: "05", eyebrow: "GitHub", title: "Atividade", description: "Sequência de contribuições." },
   { id: "contato", index: "06", eyebrow: "Contato", title: "Vamos conversar", description: "Respondo o mais breve possível." },
 ];
 
 // logo: arquivo em images/tech/. reverse: logo branco que fica escuro no tema claro.
 export const stack = [
   { title: "Front-end", items: [["React", "react"], ["Next.js", "nextjs", true], ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["HTML5", "html5"], ["CSS3", "css3"]] },
-  { title: "UI & Interação", items: [["Tailwind CSS", "tailwind"], ["Radix UI", "radix", true], ["dnd-kit"], ["D3.js", "d3"], ["Recharts"]] },
+  { title: "UI & Interação", items: [["Tailwind CSS", "tailwind"], ["Radix UI", "radix", true], ["dnd-kit"], ["D3.js", "d3"]] },
   { title: "Formulários & Estado", items: [["React Hook Form", "react-hook-form"], ["Zod", "zod"], ["Zustand"]] },
   { title: "Testes & Qualidade", items: [["Vitest", "vitest"], ["Testing Library", "testing-library"], ["Playwright", "playwright"], ["ESLint", "eslint"], ["GitHub Actions", "github-actions"]] },
   { title: "Back-end & Infra", items: [["Node.js", "nodejs"], ["PostgreSQL", "postgresql"], ["Neon", "neon"], ["Drizzle ORM", "drizzle"], ["Better Auth", "better-auth", true], ["Vercel", "vercel", true]] },
