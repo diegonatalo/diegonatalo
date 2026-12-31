@@ -5,7 +5,7 @@
 -->
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" width="100%" alt="Diego Natalo, Engenheiro de Software. Construo produtos web de ponta a ponta, do front ao deploy, usando IA no fluxo de trabalho. 11 projetos, 28 tecnologias, 6 certificados."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" width="100%" alt="Diego Natalo, Engenheiro de Software. Construo produtos web de ponta a ponta, do front ao deploy, usando IA no fluxo de trabalho. 11 projetos, 27 tecnologias, 6 certificados."></picture>
 
 <br>
 
@@ -24,7 +24,7 @@
 
 Vim do suporte técnico de um provedor de internet, onde cheguei ao N2. Lá aprendi onde o usuário trava e o que uma ferramenta precisa ter para a equipe usar de verdade. Foi assim que nasceu a Triagem Web, meu primeiro sistema usado no dia a dia.
 
-Hoje construo produtos web de ponta a ponta, do front ao deploy, com **Next.js**, **TypeScript** e **Postgres**, e uso IA no fluxo de trabalho. Testes, CI e acessibilidade fazem parte de todo projeto, não ficam para depois.
+Hoje construo produtos web de ponta a ponta, do front ao deploy, com **Next.js**, **TypeScript** e **Postgres**, e uso IA no fluxo de trabalho. Testes, CI e acessibilidade fazem parte de todo projeto do portfólio, não ficam para depois.
 
 Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, inclusive eu mesmo. Nada é perfeito, mas pizza chega bem perto. 🍕
 
@@ -34,13 +34,13 @@ Fora do código, eu treino, leio e gosto de entender como as coisas funcionam, i
 
 <br>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" width="100%" alt="Front-end: React, Next.js, TypeScript, JavaScript, HTML5, CSS3. UI e interação: Tailwind CSS, Radix UI, dnd-kit, D3.js, Recharts. Formulários e estado: React Hook Form, Zod, Zustand. Testes e qualidade: Vitest, Testing Library, Playwright, ESLint, GitHub Actions. Back-end e infra: Node.js, PostgreSQL, Neon, Drizzle ORM, Better Auth, Vercel. IA e fluxo: Claude Code, Git, pnpm."></picture></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" width="100%" alt="Front-end: React, Next.js, TypeScript, JavaScript, HTML5, CSS3. UI e interação: Tailwind CSS, Radix UI, dnd-kit, D3.js. Formulários e estado: React Hook Form, Zod, Zustand. Testes e qualidade: Vitest, Testing Library, Playwright, ESLint, GitHub Actions. Back-end e infra: Node.js, PostgreSQL, Neon, Drizzle ORM, Better Auth, Vercel. IA e fluxo: Claude Code, Git, pnpm."></picture></div>
 
 <details>
 <summary><b>Stack em texto</b></summary>
 
 - **Front-end:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3
-- **UI e interação:** Tailwind CSS, Radix UI, dnd-kit, D3.js, Recharts
+- **UI e interação:** Tailwind CSS, Radix UI, dnd-kit, D3.js
 - **Formulários e estado:** React Hook Form, Zod, Zustand
 - **Testes e qualidade:** Vitest, Testing Library, Playwright, ESLint, GitHub Actions
 - **Back-end e infra:** Node.js, PostgreSQL, Neon, Drizzle ORM, Better Auth, Vercel
